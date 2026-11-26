@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#D8B56D" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#350B19" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#100D12" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#350B19"/>
+      <stop offset="55%" stop-color="#220813"/>
+      <stop offset="100%" stop-color="#100D12"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D8B56D" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D8B56D" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#D8B56D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="goldSolid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2DEB0"/>
+      <stop offset="50%" stop-color="#D8B56D"/>
+      <stop offset="100%" stop-color="#9E7B3B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bgGrad)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+
+  <!-- Fine archival double border -->
+  <rect x="24" y="24" width="752" height="952" stroke="#D8B56D" stroke-opacity="0.35" stroke-width="1"/>
+  <rect x="34" y="34" width="732" height="932" stroke="#D8B56D" stroke-opacity="0.16" stroke-width="0.8"/>
+
+  <!-- Corner ornaments -->
+  <path d="M24 58 V24 H58" stroke="#D8B56D" stroke-opacity="0.7" stroke-width="1.5"/>
+  <path d="M742 24 H776 V58" stroke="#D8B56D" stroke-opacity="0.7" stroke-width="1.5"/>
+  <path d="M24 942 V976 H58" stroke="#D8B56D" stroke-opacity="0.7" stroke-width="1.5"/>
+  <path d="M742 976 H776 V942" stroke="#D8B56D" stroke-opacity="0.7" stroke-width="1.5"/>
+
+  <!-- Subtle starry dust -->
+  <g fill="#FFF3E1" fill-opacity="0.45">
+    <circle cx="144" cy="180" r="1.4"/>
+    <circle cx="648" cy="210" r="1.2"/>
+    <circle cx="192" cy="720" r="1.1"/>
+    <circle cx="608" cy="680" r="1.5"/>
+    <circle cx="400" cy="140" r="1.6"/>
+    <circle cx="264" cy="300" r="0.9"/>
+    <circle cx="536" cy="330" r="1.0"/>
+  </g>
+
+  <!-- Central bespoke motif -->
+  
+  <g transform="translate(400, 410)">
+    <circle cx="0" cy="0" r="190" stroke="#D8B56D" stroke-opacity="0.22" stroke-width="1"/>
+    <circle cx="0" cy="0" r="165" stroke="#D8B56D" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 6"/>
+    <path d="M0 -215 C55 -165 110 -100 110 0 C110 100 55 165 0 215 C-55 165 -110 100 -110 0 C-110 -100 -55 -165 0 -215 Z" stroke="url(#goldSolid)" stroke-opacity="0.35" stroke-width="1.2"/>
+    <!-- Intertwined wedding rings -->
+    <circle cx="-38" cy="-12" r="56" stroke="url(#goldSolid)" stroke-width="3"/>
+    <circle cx="38" cy="-12" r="56" stroke="url(#goldSolid)" stroke-width="3"/>
+    <!-- Monogram K & P -->
+    <text x="-44" y="-3" text-anchor="middle" fill="#FFF3E1" font-family="Georgia, serif" font-size="34" font-style="italic">K</text>
+    <text x="44" y="-3" text-anchor="middle" fill="#FFF3E1" font-family="Georgia, serif" font-size="34" font-style="italic">P</text>
+    <!-- Delicate rose heart crest above -->
+    <path d="M0 -88 C-10 -104 -32 -102 -32 -83 C-32 -66 -12 -52 0 -42 C12 -52 32 -66 32 -83 C32 -102 10 -104 0 -88 Z" fill="#D98B9B" fill-opacity="0.72" stroke="#D8B56D" stroke-width="1.2"/>
+    <!-- Botanical sprigs -->
+    <path d="M-125 90 Q-60 65 0 98 Q60 65 125 90" stroke="#D8B56D" stroke-opacity="0.6" stroke-width="1.4"/>
+    <circle cx="0" cy="98" r="4" fill="#D8B56D"/>
+    <text x="0" y="138" text-anchor="middle" fill="#FFF3E1" fill-opacity="0.65" font-family="Georgia, serif" font-size="14" letter-spacing="5">29 · XI · 2026</text>
+  </g>
+
+
+  <!-- Editorial caption block -->
+  <line x1="176" y1="860" x2="624" y2="860" stroke="url(#goldLine)" stroke-width="1"/>
+  <text x="400" y="896" text-anchor="middle" fill="#D8B56D" font-family="Georgia, serif" font-size="13" letter-spacing="4">PORTRAIT EDITION</text>
+  <text x="400" y="928" text-anchor="middle" fill="#FFF3E1" font-family="Georgia, serif" font-size="26" letter-spacing="1.5">KRISHAN & PAYAL</text>
+  <text x="400" y="954" text-anchor="middle" fill="#D98B9B" fill-opacity="0.85" font-family="system-ui, sans-serif" font-size="11" letter-spacing="2.5">ARCHIVAL PLACEHOLDER · ADD PHOTO IN PUBLIC/IMAGES/COUPLE</text>
+</svg>

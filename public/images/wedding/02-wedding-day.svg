@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#D8B56D" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#350B19" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#100D12" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#350B19"/>
+      <stop offset="55%" stop-color="#220813"/>
+      <stop offset="100%" stop-color="#100D12"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D8B56D" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D8B56D" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#D8B56D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="goldSolid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2DEB0"/>
+      <stop offset="50%" stop-color="#D8B56D"/>
+      <stop offset="100%" stop-color="#9E7B3B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgGrad)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+
+  <!-- Fine archival double border -->
+  <rect x="24" y="24" width="752" height="552" stroke="#D8B56D" stroke-opacity="0.35" stroke-width="1"/>
+  <rect x="34" y="34" width="732" height="532" stroke="#D8B56D" stroke-opacity="0.16" stroke-width="0.8"/>
+
+  <!-- Corner ornaments -->
+  <path d="M24 58 V24 H58" stroke="#D8B56D" stroke-opacity="0.7" stroke-width="1.5"/>
+  <path d="M742 24 H776 V58" stroke="#D8B56D" stroke-opacity="0.7" stroke-width="1.5"/>
+  <path d="M24 542 V576 H58" stroke="#D8B56D" stroke-opacity="0.7" stroke-width="1.5"/>
+  <path d="M742 576 H776 V542" stroke="#D8B56D" stroke-opacity="0.7" stroke-width="1.5"/>
+
+  <!-- Subtle starry dust -->
+  <g fill="#FFF3E1" fill-opacity="0.45">
+    <circle cx="144" cy="108" r="1.4"/>
+    <circle cx="648" cy="126" r="1.2"/>
+    <circle cx="192" cy="432" r="1.1"/>
+    <circle cx="608" cy="408" r="1.5"/>
+    <circle cx="400" cy="84" r="1.6"/>
+    <circle cx="264" cy="180" r="0.9"/>
+    <circle cx="536" cy="198" r="1.0"/>
+  </g>
+
+  <!-- Central bespoke motif -->
+  
+      <g transform="translate(400, 240)">
+        <!-- Ornate Mandap Arch -->
+        <path d="M-130 100 V-20 C-130 -95 -65 -135 0 -150 C65 -135 130 -95 130 -20 V100" stroke="url(#goldSolid)" stroke-width="2.2"/>
+        <path d="M-105 100 V-15 C-105 -75 -52 -110 0 -122 C52 -110 105 -75 105 -15 V100" stroke="#D8B56D" stroke-opacity="0.4" stroke-width="1"/>
+        <!-- Sacred Flame -->
+        <path d="M0 -45 C18 -15 26 15 0 38 C-26 15 -18 -15 0 -45 Z" fill="#D8B56D" fill-opacity="0.65"/>
+        <path d="M0 -22 C10 -4 14 14 0 28 C-14 14 -10 -4 0 -22 Z" fill="#FFF3E1" fill-opacity="0.85"/>
+        <path d="M-40 44 H40 L28 66 H-28 Z" stroke="#D8B56D" stroke-width="1.6"/>
+      </g>
+    
+
+  <!-- Editorial caption block -->
+  <line x1="176" y1="460" x2="624" y2="460" stroke="url(#goldLine)" stroke-width="1"/>
+  <text x="400" y="496" text-anchor="middle" fill="#D8B56D" font-family="Georgia, serif" font-size="13" letter-spacing="4">SACRED VOWS</text>
+  <text x="400" y="528" text-anchor="middle" fill="#FFF3E1" font-family="Georgia, serif" font-size="26" letter-spacing="1.5">THE WEDDING DAY</text>
+  <text x="400" y="554" text-anchor="middle" fill="#D98B9B" fill-opacity="0.85" font-family="system-ui, sans-serif" font-size="11" letter-spacing="2.5">29 NOVEMBER 2025 · PLACEHOLDER ARTWORK</text>
+</svg>

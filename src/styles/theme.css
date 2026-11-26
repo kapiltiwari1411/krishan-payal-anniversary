@@ -1,0 +1,130 @@
+:root {
+  --color-burgundy: #350B19;
+  --color-burgundy-deep: #22060f;
+  --color-midnight: #100D12;
+  --color-gold: #D8B56D;
+  --color-gold-soft: #e6cb91;
+  --color-ivory: #FFF3E1;
+  --color-rose: #D98B9B;
+
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-script: 'Great Vibes', 'Brush Script MT', cursive;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-midnight);
+    color: var(--color-ivory);
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-midnight);
+    color: var(--color-ivory);
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+  }
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-sans-modern {
+  font-family: var(--font-sans);
+}
+
+.font-script-romantic {
+  font-family: var(--font-script);
+}
+
+/* Luxury custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #100D12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(216, 181, 109, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(216, 181, 109, 0.65);
+}
+
+/* Subtle film grain texture for cinema depth */
+.film-grain {
+  pointer-events: none;
+  background-image: radial-gradient(rgba(255, 243, 225, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+  opacity: 0.35;
+}
+
+/* Champagne gold hairline divider */
+.gold-hairline {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(216, 181, 109, 0.55) 50%,
+    transparent 100%
+  );
+}
+
+/* 3D envelope perspective utilities */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* CSS fallback falling petals for non-WebGL / reduced environments */
+@keyframes petalFall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg) rotateX(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.7;
+  }
+  85% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(var(--drift, 60px), 108vh, 0) rotate(320deg) rotateX(180deg);
+    opacity: 0;
+  }
+}
+
+.css-petal {
+  animation: petalFall var(--duration, 14s) linear infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .css-petal {
+    animation: none !important;
+    opacity: 0.25 !important;
+  }
+}
